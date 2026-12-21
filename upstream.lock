@@ -1,0 +1,11 @@
+# Pinned upstream commits. One line each: name, repository, full commit SHA.
+#
+# emil    installed as-is by install.sh (not stored in this repo)
+# tstack  source of the shipping skills under skills/ (see NOTICE.md)
+# pstack  source of the rigor skills under skills/ (see NOTICE.md)
+#
+# To move a pin: run scripts/upstream.sh drift, read the changes, port what
+# applies, then replace the SHA here.
+emil    https://github.com/emilkowalski/skills  82d613b20ae1ef6e8c1951232d8f8edabf784f95
+tstack  https://github.com/t3dotgg/tstack       b4260d887cf22bd26617cdf86847138577d46414
+pstack  https://github.com/cursor/plugins       6e5454d3122958dd6a90e7299668a37cf2440ec3
